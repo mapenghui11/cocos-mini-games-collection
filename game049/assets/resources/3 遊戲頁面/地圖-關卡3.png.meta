@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "ecabb04a-9b3f-452d-b7aa-56db9ff4250d",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "ecabb04a-9b3f-452d-b7aa-56db9ff4250d@6c48a",
+      "displayName": "地圖-關卡3",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "ecabb04a-9b3f-452d-b7aa-56db9ff4250d",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "ecabb04a-9b3f-452d-b7aa-56db9ff4250d@f9941",
+      "displayName": "地圖-關卡3",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 1.5,
+        "offsetY": -2,
+        "trimX": 12,
+        "trimY": 19,
+        "width": 619,
+        "height": 728,
+        "rawWidth": 640,
+        "rawHeight": 762,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -309.5,
+            -364,
+            0,
+            309.5,
+            -364,
+            0,
+            -309.5,
+            364,
+            0,
+            309.5,
+            364,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            12,
+            743,
+            631,
+            743,
+            12,
+            15,
+            631,
+            15
+          ],
+          "nuv": [
+            0.01875,
+            0.01968503937007874,
+            0.9859375,
+            0.01968503937007874,
+            0.01875,
+            0.9750656167979003,
+            0.9859375,
+            0.9750656167979003
+          ],
+          "minPos": [
+            -309.5,
+            -364,
+            0
+          ],
+          "maxPos": [
+            309.5,
+            364,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "ecabb04a-9b3f-452d-b7aa-56db9ff4250d@6c48a",
+        "atlasUuid": ""
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false,
+    "redirect": "ecabb04a-9b3f-452d-b7aa-56db9ff4250d@f9941"
+  }
+}

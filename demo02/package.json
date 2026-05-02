@@ -1,0 +1,11 @@
+{
+  "name": "NewProject",
+  "uuid": "ef097c07-0beb-477a-9df6-1905a2735681",
+  "creator": {
+    "version": "3.8.2"
+  },
+  "description": "",
+  "dependencies": {
+    "axios": "^1.6.7"
+  }
+}

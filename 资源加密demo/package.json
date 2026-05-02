@@ -1,0 +1,11 @@
+{
+  "name": "encrypt",
+  "uuid": "1be776cd-713d-4ade-b241-6fb9e33375a3",
+  "version": "3.5.2",
+  "creator": {
+    "version": "3.5.2"
+  },
+  "dependencies": {
+    "javascript-obfuscator": "^4.0.0"
+  }
+}

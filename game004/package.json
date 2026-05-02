@@ -1,0 +1,10 @@
+{
+  "name": "PocketMonsters",
+  "uuid": "6005568b-6552-427c-8597-20aa43d85088",
+  "creator": {
+    "version": "3.8.2"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^4.1.0"
+  }
+}

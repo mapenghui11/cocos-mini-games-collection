@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "d9ac3ee5-a998-4f14-8a5e-7f72bfe4c0b6",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "d9ac3ee5-a998-4f14-8a5e-7f72bfe4c0b6@6c48a",
+      "displayName": "擊殺數量圖標",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "d9ac3ee5-a998-4f14-8a5e-7f72bfe4c0b6",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "d9ac3ee5-a998-4f14-8a5e-7f72bfe4c0b6@f9941",
+      "displayName": "擊殺數量圖標",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 1,
+        "offsetY": -2,
+        "trimX": 12,
+        "trimY": 12,
+        "width": 106,
+        "height": 108,
+        "rawWidth": 128,
+        "rawHeight": 128,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -53,
+            -54,
+            0,
+            53,
+            -54,
+            0,
+            -53,
+            54,
+            0,
+            53,
+            54,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            12,
+            116,
+            118,
+            116,
+            12,
+            8,
+            118,
+            8
+          ],
+          "nuv": [
+            0.09375,
+            0.0625,
+            0.921875,
+            0.0625,
+            0.09375,
+            0.90625,
+            0.921875,
+            0.90625
+          ],
+          "minPos": [
+            -53,
+            -54,
+            0
+          ],
+          "maxPos": [
+            53,
+            54,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "d9ac3ee5-a998-4f14-8a5e-7f72bfe4c0b6@6c48a",
+        "atlasUuid": ""
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false,
+    "redirect": "d9ac3ee5-a998-4f14-8a5e-7f72bfe4c0b6@f9941"
+  }
+}

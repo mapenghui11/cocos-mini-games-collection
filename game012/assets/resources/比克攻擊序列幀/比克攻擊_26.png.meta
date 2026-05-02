@@ -1,0 +1,134 @@
+{
+  "ver": "1.0.26",
+  "importer": "image",
+  "imported": true,
+  "uuid": "18861010-6fe8-4ca9-b60e-315583b8c016",
+  "files": [
+    ".json",
+    ".png"
+  ],
+  "subMetas": {
+    "6c48a": {
+      "importer": "texture",
+      "uuid": "18861010-6fe8-4ca9-b60e-315583b8c016@6c48a",
+      "displayName": "比克攻擊_26",
+      "id": "6c48a",
+      "name": "texture",
+      "userData": {
+        "wrapModeS": "clamp-to-edge",
+        "wrapModeT": "clamp-to-edge",
+        "imageUuidOrDatabaseUri": "18861010-6fe8-4ca9-b60e-315583b8c016",
+        "isUuid": true,
+        "visible": false,
+        "minfilter": "linear",
+        "magfilter": "linear",
+        "mipfilter": "none",
+        "anisotropy": 0
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "f9941": {
+      "importer": "sprite-frame",
+      "uuid": "18861010-6fe8-4ca9-b60e-315583b8c016@f9941",
+      "displayName": "比克攻擊_26",
+      "id": "f9941",
+      "name": "spriteFrame",
+      "userData": {
+        "trimType": "auto",
+        "trimThreshold": 1,
+        "rotated": false,
+        "offsetX": 9.5,
+        "offsetY": 0,
+        "trimX": 20,
+        "trimY": 4,
+        "width": 123,
+        "height": 97,
+        "rawWidth": 144,
+        "rawHeight": 105,
+        "borderTop": 0,
+        "borderBottom": 0,
+        "borderLeft": 0,
+        "borderRight": 0,
+        "packable": true,
+        "pixelsToUnit": 100,
+        "pivotX": 0.5,
+        "pivotY": 0.5,
+        "meshType": 0,
+        "vertices": {
+          "rawPosition": [
+            -61.5,
+            -48.5,
+            0,
+            61.5,
+            -48.5,
+            0,
+            -61.5,
+            48.5,
+            0,
+            61.5,
+            48.5,
+            0
+          ],
+          "indexes": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            3
+          ],
+          "uv": [
+            20,
+            101,
+            143,
+            101,
+            20,
+            4,
+            143,
+            4
+          ],
+          "nuv": [
+            0.1388888888888889,
+            0.0380952380952381,
+            0.9930555555555556,
+            0.0380952380952381,
+            0.1388888888888889,
+            0.9619047619047619,
+            0.9930555555555556,
+            0.9619047619047619
+          ],
+          "minPos": [
+            -61.5,
+            -48.5,
+            0
+          ],
+          "maxPos": [
+            61.5,
+            48.5,
+            0
+          ]
+        },
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "18861010-6fe8-4ca9-b60e-315583b8c016@6c48a",
+        "atlasUuid": ""
+      },
+      "ver": "1.0.12",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "type": "sprite-frame",
+    "hasAlpha": true,
+    "fixAlphaTransparencyArtifacts": false,
+    "redirect": "18861010-6fe8-4ca9-b60e-315583b8c016@f9941"
+  }
+}
